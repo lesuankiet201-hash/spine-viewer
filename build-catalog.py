@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 ASSETS = ROOT / "assets"
-GROUPS = ["Tam-Quoc-Chibi", "Anime-Chibi", "Spine Pro", "349-con-Pokemon-pass-thuong"]
+GROUPS = ["Tam-Quoc-Chibi", "Anime-Chibi", "349-con-Pokemon-pass-thuong"]
 VALID_IMAGES = {".png", ".webp", ".jpg", ".jpeg"}
 
 

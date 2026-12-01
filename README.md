@@ -1,6 +1,6 @@
 # Spine Viewer
 
-Trang xem Spine trên GitHub Pages. Thư viện tải lên gồm bốn thư mục trong `assets/`; danh sách 1.973 cặp skeleton/atlas được tạo từ các file JSON/SKEL và ATLAS.
+Trang xem Spine trên GitHub Pages. Thư viện tải lên gồm ba bộ nhân vật trong `assets/`; danh sách skeleton/atlas được tạo từ các file JSON/SKEL và ATLAS.
 
 ## Xem trên web
 
