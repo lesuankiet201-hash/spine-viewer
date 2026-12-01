@@ -57,13 +57,18 @@ function loadRuntime(version) {
     document.querySelector('#runtime-css')?.remove();
     document.querySelector('#runtime-script')?.remove();
     delete window.spine;
+    const legacy38 = version === '3.8';
     const css = document.createElement('link');
     css.id = 'runtime-css'; css.rel = 'stylesheet';
-    css.href = `https://unpkg.com/@esotericsoftware/spine-player@${version}.*/dist/spine-player.min.css`;
+    css.href = legacy38
+      ? 'https://raw.githubusercontent.com/EsotericSoftware/spine-runtimes/3.8/spine-ts/player/css/spine-player.css'
+      : `https://unpkg.com/@esotericsoftware/spine-player@${version}.*/dist/spine-player.min.css`;
     document.head.append(css);
     const script = document.createElement('script');
     script.id = 'runtime-script'; script.async = true;
-    script.src = `https://unpkg.com/@esotericsoftware/spine-player@${version}.*/dist/iife/spine-player.min.js`;
+    script.src = legacy38
+      ? 'https://raw.githubusercontent.com/EsotericSoftware/spine-runtimes/3.8/spine-ts/build/spine-player.js'
+      : `https://unpkg.com/@esotericsoftware/spine-player@${version}.*/dist/iife/spine-player.min.js`;
     script.onload = () => { window.__spineRuntimeVersion = version; resolve(); };
     script.onerror = () => reject(new Error(`Không tải được runtime Spine ${version}. Kiểm tra kết nối mạng rồi thử lại.`));
     document.head.append(script);
@@ -80,23 +85,61 @@ async function dataUri(file) {
   return `data:${mime};base64,${btoa(binary)}`;
 }
 
+function exportDirectory(file) {
+  const path = file.webkitRelativePath || file.name;
+  return path.includes('/') ? path.slice(0, path.lastIndexOf('/')) : '';
+}
+
+function chooseAssets() {
+  const skeletons = files.filter(file => /\.(json|skel)$/i.test(file.name));
+  const atlases = files.filter(file => /\.atlas$/i.test(file.name));
+  if (!skeletons.length || !atlases.length) return {};
+  const pairedSkeleton = skeletons.find(skeleton => atlases.some(atlas => exportDirectory(atlas) === exportDirectory(skeleton)));
+  const skeleton = pairedSkeleton || skeletons[0];
+  const sameDirectoryAtlases = atlases.filter(atlas => exportDirectory(atlas) === exportDirectory(skeleton));
+  const baseName = skeleton.name.replace(/\.(json|skel)$/i, '').replace(/-(pro|ess)$/i, '');
+  const atlas = sameDirectoryAtlases.find(file => file.name.replace(/\.atlas$/i, '') === baseName)
+    || sameDirectoryAtlases.find(file => /-pma\.atlas$/i.test(file.name) && /-ess\.(json|skel)$/i.test(skeleton.name))
+    || sameDirectoryAtlases[0]
+    || atlases[0];
+  return { skeleton, atlas };
+}
+
+async function matchRuntimeToExport(skeleton) {
+  if (!skeleton.name.toLowerCase().endsWith('.json')) return;
+  try {
+    const data = JSON.parse(await skeleton.text());
+    const version = String(data.skeleton?.spine || '').match(/^(\d+\.\d+)/)?.[1];
+    if ([...versionSelect.options].some(option => option.value === version)) versionSelect.value = version;
+  } catch { /* Keep the version chosen by the user when export metadata is missing. */ }
+}
+
 openButton.addEventListener('click', async () => {
-  const skeleton = files.find(file => /\.(json|skel)$/i.test(file.name));
-  const atlas = files.find(file => /\.atlas$/i.test(file.name));
+  const { skeleton, atlas } = chooseAssets();
   if (!skeleton || !atlas) return;
   openButton.disabled = true;
   openButton.textContent = 'Đang tải…';
   statusBox.classList.remove('visible');
   try {
+    await matchRuntimeToExport(skeleton);
     await loadRuntime(versionSelect.value);
+    const textureNames = new Set((await atlas.text()).split(/\r?\n/).filter(line => /\.(png|webp|jpe?g)$/i.test(line.trim())).map(line => line.trim().split(/[\\/]/).pop()));
+    const exportFiles = files.filter(file => exportDirectory(file) === exportDirectory(skeleton));
+    const filesForPlayer = exportFiles.length ? exportFiles : files;
     const rawDataURIs = {};
-    for (const file of files) rawDataURIs[file.name] = await dataUri(file);
+    for (const file of filesForPlayer) {
+      if (file === skeleton || file === atlas || textureNames.has(file.name)) rawDataURIs[file.name] = await dataUri(file);
+    }
     playerContainer.replaceChildren();
     playerContainer.id = 'player-container';
     stageEmpty.hidden = true;
+    const legacy38 = versionSelect.value === '3.8';
+    const skeletonConfig = legacy38
+      ? (skeleton.name.toLowerCase().endsWith('.json') ? { jsonUrl: skeleton.name } : { skelUrl: skeleton.name })
+      : { skeleton: skeleton.name };
     activePlayer = new spine.SpinePlayer('player-container', {
-      skeleton: skeleton.name,
-      atlas: atlas.name,
+      ...skeletonConfig,
+      ...(legacy38 ? { atlasUrl: atlas.name } : { atlas: atlas.name }),
       rawDataURIs,
       alpha: true,
       backgroundColor: '#00000000',
