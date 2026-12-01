@@ -1,0 +1,181 @@
+
+character_daobing.png
+size: 93,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_head1
+  rotate: false
+  xy: 2, 221
+  size: 57, 44
+  orig: 57, 44
+  offset: 0, 0
+  index: -1
+_0001_head2
+  rotate: false
+  xy: 61, 223
+  size: 26, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+_0002_face_smile
+  rotate: false
+  xy: 48, 181
+  size: 43, 38
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+_0003_face_angry
+  rotate: false
+  xy: 48, 141
+  size: 43, 38
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+_0004_face_cry
+  rotate: false
+  xy: 2, 93
+  size: 44, 39
+  orig: 44, 39
+  offset: 0, 0
+  index: -1
+_0005_face_weak
+  rotate: false
+  xy: 48, 101
+  size: 43, 38
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+_0006_face
+  rotate: false
+  xy: 48, 61
+  size: 43, 38
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+_0007_head3
+  rotate: false
+  xy: 2, 11
+  size: 13, 26
+  orig: 13, 26
+  offset: 0, 0
+  index: -1
+_0008_head4
+  rotate: false
+  xy: 2, 39
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+_0009_lefthand
+  rotate: false
+  xy: 53, 2
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+_0010_leftforearm
+  rotate: false
+  xy: 42, 40
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+_0011_leftforearm
+  rotate: true
+  xy: 62, 42
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+_0012_spine
+  rotate: false
+  xy: 2, 177
+  size: 44, 42
+  orig: 44, 42
+  offset: 0, 0
+  index: -1
+_0013_hips
+  rotate: false
+  xy: 2, 66
+  size: 42, 25
+  orig: 42, 25
+  offset: 0, 0
+  index: -1
+_0014_leftupleg
+  rotate: false
+  xy: 17, 17
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+_0015_leftfoot
+  rotate: true
+  xy: 84, 50
+  size: 9, 6
+  orig: 9, 6
+  offset: 0, 0
+  index: -1
+_0016_leftleg
+  rotate: true
+  xy: 17, 2
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+_0017_rightupleg
+  rotate: false
+  xy: 59, 20
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+_0018_rightleg
+  rotate: false
+  xy: 79, 27
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+_0019_rightfoot
+  rotate: false
+  xy: 2, 3
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+_0020_weapon1
+  rotate: false
+  xy: 2, 134
+  size: 44, 41
+  orig: 44, 41
+  offset: 0, 0
+  index: -1
+_0021_rightarm
+  rotate: true
+  xy: 36, 2
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+_0022_rightforearm
+  rotate: false
+  xy: 42, 17
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+_0023_righthand
+  rotate: false
+  xy: 79, 13
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+_0024_weapon2
+  rotate: false
+  xy: 69, 2
+  size: 17, 9
+  orig: 17, 9
+  offset: 0, 0
+  index: -1

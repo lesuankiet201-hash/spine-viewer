@@ -1,0 +1,258 @@
+
+character_zhayaobing.png
+size: 314,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_skull1
+  rotate: false
+  xy: 27, 3
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+_0001_skull2
+  rotate: false
+  xy: 2, 2
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+_0002_liuhai1
+  rotate: true
+  xy: 181, 19
+  size: 21, 29
+  orig: 21, 29
+  offset: 0, 0
+  index: -1
+_0003_liuhai2
+  rotate: false
+  xy: 242, 51
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+_0004_liuhai3
+  rotate: false
+  xy: 198, 44
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+_0005_hair2
+  rotate: true
+  xy: 134, 2
+  size: 15, 49
+  orig: 15, 49
+  offset: 0, 0
+  index: -1
+_0006_hair3
+  rotate: true
+  xy: 134, 19
+  size: 21, 45
+  orig: 21, 45
+  offset: 0, 0
+  index: -1
+_0007_hair4
+  rotate: true
+  xy: 295, 117
+  size: 22, 17
+  orig: 22, 17
+  offset: 0, 0
+  index: -1
+_0008_face_weak
+  rotate: false
+  xy: 2, 78
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+_0009_face_anger
+  rotate: false
+  xy: 2, 15
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+_0010_face_asdeness
+  rotate: false
+  xy: 68, 78
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+_0011_face_smile
+  rotate: false
+  xy: 68, 15
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+_0012_face
+  rotate: false
+  xy: 134, 78
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+_0013_hair5
+  rotate: true
+  xy: 224, 43
+  size: 28, 16
+  orig: 28, 16
+  offset: 0, 0
+  index: -1
+_0014_hair6
+  rotate: true
+  xy: 134, 42
+  size: 34, 62
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+_0015_hair7
+  rotate: false
+  xy: 272, 104
+  size: 21, 35
+  orig: 21, 35
+  offset: 0, 0
+  index: -1
+_0016_hair8
+  rotate: false
+  xy: 244, 96
+  size: 26, 43
+  orig: 26, 43
+  offset: 0, 0
+  index: -1
+_0017_collar
+  rotate: true
+  xy: 295, 76
+  size: 24, 16
+  orig: 24, 16
+  offset: 0, 0
+  index: -1
+_0018_l_forearm
+  rotate: true
+  xy: 201, 2
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+_0019_l_upperarm
+  rotate: false
+  xy: 295, 102
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+_0020_l_hand
+  rotate: true
+  xy: 15, 2
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+_0021_belt
+  rotate: false
+  xy: 200, 73
+  size: 36, 14
+  orig: 36, 14
+  offset: 0, 0
+  index: -1
+_0022_body
+  rotate: false
+  xy: 212, 18
+  size: 27, 23
+  orig: 27, 23
+  offset: 0, 0
+  index: -1
+_0023_crothes
+  rotate: false
+  xy: 269, 36
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+_0024_l_crus
+  rotate: false
+  xy: 294, 61
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+_0025_l_thigh
+  rotate: false
+  xy: 242, 5
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+_0026_r_thigh
+  rotate: true
+  xy: 275, 81
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+_0027_r_crus
+  rotate: false
+  xy: 294, 47
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+_0028_r_finger
+  rotate: true
+  xy: 269, 22
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+_0029_firecracker
+  rotate: true
+  xy: 242, 26
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+_0030_r_hand
+  rotate: false
+  xy: 263, 7
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+_0031_r_forearm
+  rotate: false
+  xy: 185, 2
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+_0032_r_upperarm
+  rotate: true
+  xy: 222, 2
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+_0033_hair9
+  rotate: true
+  xy: 244, 78
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1
+_0034_hair12
+  rotate: true
+  xy: 269, 51
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+_0035_basket
+  rotate: false
+  xy: 200, 89
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1

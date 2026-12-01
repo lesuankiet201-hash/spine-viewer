@@ -1,0 +1,356 @@
+
+character_nanhuaxiangu.png
+size: 787,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6_4
+  rotate: false
+  xy: 502, 29
+  size: 47, 47
+  orig: 60, 51
+  offset: 7, 3
+  index: -1
+anger
+  rotate: true
+  xy: 168, 2
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+belt
+  rotate: true
+  xy: 551, 2
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+crotch1
+  rotate: false
+  xy: 675, 2
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1
+crotch2
+  rotate: true
+  xy: 661, 33
+  size: 16, 30
+  orig: 16, 30
+  offset: 0, 0
+  index: -1
+crotch3
+  rotate: false
+  xy: 589, 2
+  size: 30, 22
+  orig: 30, 22
+  offset: 0, 0
+  index: -1
+crotch4
+  rotate: false
+  xy: 657, 51
+  size: 44, 25
+  orig: 44, 25
+  offset: 0, 0
+  index: -1
+cry
+  rotate: true
+  xy: 207, 2
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+ear
+  rotate: true
+  xy: 760, 22
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+hair1
+  rotate: true
+  xy: 247, 49
+  size: 27, 78
+  orig: 27, 78
+  offset: 0, 0
+  index: -1
+hair2
+  rotate: true
+  xy: 636, 27
+  size: 21, 23
+  orig: 22, 23
+  offset: 1, 0
+  index: -1
+hair3_1
+  rotate: true
+  xy: 571, 2
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
+hair3_2
+  rotate: true
+  xy: 551, 23
+  size: 19, 36
+  orig: 19, 36
+  offset: 0, 0
+  index: -1
+hair3_3
+  rotate: true
+  xy: 168, 46
+  size: 30, 77
+  orig: 30, 77
+  offset: 0, 0
+  index: -1
+hair6
+  rotate: false
+  xy: 447, 42
+  size: 53, 34
+  orig: 53, 34
+  offset: 0, 0
+  index: -1
+hair_hou1
+  rotate: false
+  xy: 725, 24
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+hair_hou2
+  rotate: false
+  xy: 744, 20
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+hair_hou3
+  rotate: true
+  xy: 465, 17
+  size: 23, 33
+  orig: 23, 33
+  offset: 0, 0
+  index: -1
+hair_hou4
+  rotate: true
+  xy: 327, 50
+  size: 26, 62
+  orig: 26, 62
+  offset: 0, 0
+  index: -1
+hair_hou5
+  rotate: false
+  xy: 144, 2
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+hair_hou6
+  rotate: false
+  xy: 693, 29
+  size: 8, 20
+  orig: 8, 20
+  offset: 0, 0
+  index: -1
+hair_hou7
+  rotate: true
+  xy: 621, 2
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+hair_hou8
+  rotate: true
+  xy: 2, 8
+  size: 68, 93
+  orig: 68, 93
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 391, 4
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+l_arm
+  rotate: false
+  xy: 693, 2
+  size: 14, 25
+  orig: 14, 25
+  offset: 0, 0
+  index: -1
+l_hand
+  rotate: false
+  xy: 589, 34
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+l_piaodai0
+  rotate: true
+  xy: 551, 44
+  size: 32, 49
+  orig: 32, 49
+  offset: 0, 0
+  index: -1
+l_piaodai1
+  rotate: false
+  xy: 602, 26
+  size: 32, 22
+  orig: 32, 22
+  offset: 0, 0
+  index: -1
+l_piaodai2
+  rotate: false
+  xy: 97, 2
+  size: 45, 14
+  orig: 45, 14
+  offset: 0, 0
+  index: -1
+l_piaodai3
+  rotate: false
+  xy: 362, 3
+  size: 27, 45
+  orig: 27, 45
+  offset: 0, 0
+  index: -1
+l_upperarm
+  rotate: false
+  xy: 750, 4
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+part
+  rotate: false
+  xy: 725, 16
+  size: 17, 6
+  orig: 17, 6
+  offset: 0, 0
+  index: -1
+pp_0
+  rotate: false
+  xy: 97, 18
+  size: 69, 58
+  orig: 78, 66
+  offset: 1, 0
+  index: -1
+r_arm
+  rotate: false
+  xy: 503, 2
+  size: 17, 25
+  orig: 17, 25
+  offset: 0, 0
+  index: -1
+r_hand
+  rotate: false
+  xy: 776, 23
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+r_piaodai1
+  rotate: false
+  xy: 602, 50
+  size: 53, 26
+  orig: 53, 26
+  offset: 0, 0
+  index: -1
+r_piaodai2
+  rotate: false
+  xy: 465, 2
+  size: 36, 13
+  orig: 36, 13
+  offset: 0, 0
+  index: -1
+r_piaodai3
+  rotate: false
+  xy: 338, 2
+  size: 22, 46
+  orig: 22, 46
+  offset: 0, 0
+  index: -1
+r_upperarm
+  rotate: false
+  xy: 709, 14
+  size: 14, 23
+  orig: 14, 23
+  offset: 0, 0
+  index: -1
+smile
+  rotate: false
+  xy: 703, 39
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 652, 2
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+toushi1
+  rotate: false
+  xy: 247, 2
+  size: 49, 45
+  orig: 49, 45
+  offset: 0, 0
+  index: -1
+toushi2
+  rotate: false
+  xy: 435, 9
+  size: 28, 31
+  orig: 28, 31
+  offset: 0, 0
+  index: -1
+toushi5
+  rotate: false
+  xy: 522, 3
+  size: 27, 24
+  orig: 27, 24
+  offset: 0, 0
+  index: -1
+toushi9
+  rotate: false
+  xy: 391, 43
+  size: 54, 33
+  orig: 54, 33
+  offset: 0, 0
+  index: -1
+weak
+  rotate: true
+  xy: 747, 34
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+weapon1
+  rotate: true
+  xy: 298, 2
+  size: 45, 38
+  orig: 45, 38
+  offset: 0, 0
+  index: -1
+weapon2
+  rotate: true
+  xy: 709, 2
+  size: 10, 19
+  orig: 10, 19
+  offset: 0, 0
+  index: -1
+weapon3
+  rotate: true
+  xy: 776, 13
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+weapon4
+  rotate: true
+  xy: 730, 2
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
