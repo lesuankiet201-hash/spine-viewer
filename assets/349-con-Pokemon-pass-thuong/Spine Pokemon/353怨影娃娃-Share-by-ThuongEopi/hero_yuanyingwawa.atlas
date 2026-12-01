@@ -1,0 +1,391 @@
+
+hero_yuanyingwawa.png
+size: 1018,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/GF_467
+  rotate: true
+  xy: 313, 409
+  size: 202, 201
+  orig: 215, 215
+  offset: 5, 5
+  index: -1
+effect/TX_dg1_0050
+  rotate: true
+  xy: 662, 126
+  size: 118, 65
+  orig: 118, 65
+  offset: 0, 0
+  index: -1
+effect/TX_yan_smoke
+  rotate: true
+  xy: 313, 281
+  size: 126, 123
+  orig: 126, 123
+  offset: 0, 0
+  index: -1
+effect/canying
+  rotate: false
+  xy: 729, 27
+  size: 61, 109
+  orig: 61, 109
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 1, 613
+  size: 418, 418
+  orig: 418, 418
+  offset: 0, 0
+  index: -1
+effect/guangyun2
+  rotate: false
+  xy: 421, 613
+  size: 418, 418
+  orig: 418, 418
+  offset: 0, 0
+  index: -1
+effect/luoxuan045
+  rotate: true
+  xy: 1, 278
+  size: 333, 310
+  orig: 333, 310
+  offset: 0, 0
+  index: -1
+effect/shouji20_2
+  rotate: false
+  xy: 841, 722
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+effect/shouji20_3
+  rotate: false
+  xy: 841, 570
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+effect/shouji20_4
+  rotate: true
+  xy: 516, 448
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+effect/shouji20_5
+  rotate: false
+  xy: 668, 461
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+effect/smoke
+  rotate: true
+  xy: 269, 52
+  size: 224, 216
+  orig: 224, 216
+  offset: 0, 0
+  index: -1
+effect/vzs_sk2_bz0005_1
+  rotate: false
+  xy: 1, 10
+  size: 266, 266
+  orig: 266, 266
+  offset: 0, 0
+  index: -1
+effect/wargolem_001
+  rotate: true
+  xy: 269, 1
+  size: 49, 82
+  orig: 54, 108
+  offset: 1, 0
+  index: -1
+effect/wargolem_002
+  rotate: false
+  xy: 920, 3
+  size: 54, 88
+  orig: 54, 108
+  offset: 0, 10
+  index: -1
+effect/wargolem_003
+  rotate: true
+  xy: 639, 70
+  size: 54, 81
+  orig: 54, 108
+  offset: 0, 23
+  index: -1
+effect/wargolem_004
+  rotate: true
+  xy: 792, 1
+  size: 53, 72
+  orig: 54, 108
+  offset: 1, 35
+  index: -1
+effect/wargolem_005
+  rotate: false
+  xy: 522, 9
+  size: 53, 62
+  orig: 54, 108
+  offset: 1, 46
+  index: -1
+effect/wargolem_006
+  rotate: false
+  xy: 353, 1
+  size: 54, 49
+  orig: 54, 108
+  offset: 0, 59
+  index: -1
+effect/wargolem_007
+  rotate: false
+  xy: 469, 9
+  size: 51, 41
+  orig: 54, 108
+  offset: 1, 67
+  index: -1
+effect/xuexing
+  rotate: false
+  xy: 841, 874
+  size: 159, 157
+  orig: 159, 157
+  offset: 0, 0
+  index: -1
+effect/youlingX
+  rotate: true
+  xy: 952, 355
+  size: 213, 61
+  orig: 213, 61
+  offset: 0, 0
+  index: -1
+effect/yuanyingchongchong0001
+  rotate: true
+  xy: 487, 226
+  size: 59, 24
+  orig: 122, 120
+  offset: 27, 0
+  index: -1
+effect/yuanyingchongchong0002
+  rotate: false
+  xy: 819, 56
+  size: 99, 83
+  orig: 122, 120
+  offset: 8, 0
+  index: -1
+effect/yuanyingchongchong0003
+  rotate: true
+  xy: 731, 248
+  size: 108, 88
+  orig: 122, 120
+  offset: 5, 0
+  index: -1
+effect/yuanyingchongchong0008
+  rotate: false
+  xy: 438, 287
+  size: 119, 120
+  orig: 122, 120
+  offset: 0, 0
+  index: -1
+effect/yuanyingchongchong0009
+  rotate: true
+  xy: 731, 138
+  size: 108, 86
+  orig: 122, 120
+  offset: 7, 0
+  index: -1
+effect/yuanyingchongchong0011
+  rotate: true
+  xy: 731, 358
+  size: 101, 98
+  orig: 122, 120
+  offset: 13, 0
+  index: -1
+effect/yuanyingchongchong0012
+  rotate: true
+  xy: 522, 177
+  size: 108, 115
+  orig: 122, 120
+  offset: 9, 0
+  index: -1
+effect/yuanyingchongchong0015
+  rotate: true
+  xy: 833, 453
+  size: 115, 117
+  orig: 122, 120
+  offset: 0, 3
+  index: -1
+effect/yun_5
+  rotate: true
+  xy: 668, 246
+  size: 213, 61
+  orig: 213, 61
+  offset: 0, 0
+  index: -1
+jijiao
+  rotate: true
+  xy: 409, 10
+  size: 40, 58
+  orig: 40, 58
+  offset: 0, 0
+  index: -1
+qunbai0001
+  rotate: true
+  xy: 559, 290
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+qunbai0002
+  rotate: false
+  xy: 831, 349
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+qunbai0003
+  rotate: false
+  xy: 821, 245
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+qunbai0004
+  rotate: false
+  xy: 520, 73
+  size: 117, 102
+  orig: 118, 102
+  offset: 1, 0
+  index: -1
+qunbai0005
+  rotate: false
+  xy: 819, 141
+  size: 117, 102
+  orig: 118, 102
+  offset: 1, 0
+  index: -1
+tou
+  rotate: true
+  xy: 938, 93
+  size: 95, 79
+  orig: 95, 79
+  offset: 0, 0
+  index: -1
+y_yanjing
+  rotate: false
+  xy: 604, 410
+  size: 41, 36
+  orig: 41, 36
+  offset: 0, 0
+  index: -1
+y_yanjing_biyan
+  rotate: true
+  xy: 639, 251
+  size: 37, 21
+  orig: 37, 21
+  offset: 0, 0
+  index: -1
+y_yanjing_faguang
+  rotate: false
+  xy: 516, 410
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+y_yanjing_kaixin
+  rotate: true
+  xy: 639, 176
+  size: 34, 20
+  orig: 34, 20
+  offset: 0, 0
+  index: -1
+y_yanjing_shouji
+  rotate: false
+  xy: 487, 198
+  size: 31, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: true
+  xy: 951, 190
+  size: 163, 54
+  orig: 163, 60
+  offset: 0, 2
+  index: -1
+z_yanjing
+  rotate: false
+  xy: 976, 55
+  size: 41, 36
+  orig: 41, 36
+  offset: 0, 0
+  index: -1
+z_yanjing_biyan
+  rotate: true
+  xy: 639, 212
+  size: 37, 21
+  orig: 37, 21
+  offset: 0, 0
+  index: -1
+z_yanjing_faguang
+  rotate: false
+  xy: 560, 410
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+z_yanjing_kaixin
+  rotate: true
+  xy: 487, 134
+  size: 34, 20
+  orig: 34, 20
+  offset: 0, 0
+  index: -1
+z_yanjing_shouji
+  rotate: false
+  xy: 487, 170
+  size: 31, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+ziuba
+  rotate: true
+  xy: 1002, 963
+  size: 33, 9
+  orig: 33, 9
+  offset: 0, 0
+  index: -1
+zoumeitou
+  rotate: true
+  xy: 1002, 938
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+zuiba2
+  rotate: true
+  xy: 1014, 994
+  size: 37, 3
+  orig: 37, 3
+  offset: 0, 0
+  index: -1
+zuiba3
+  rotate: true
+  xy: 1002, 998
+  size: 33, 10
+  orig: 33, 10
+  offset: 0, 0
+  index: -1
+zuiba_zhangkai
+  rotate: false
+  xy: 487, 111
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+zuinba_Oxing2
+  rotate: false
+  xy: 647, 430
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
