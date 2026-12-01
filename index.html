@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Trình xem animation Spine chạy trên trình duyệt.">
+  <title>Spine Viewer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Spine Viewer trang chủ"><span class="brand-mark">S</span><span>SPINE<span class="brand-light"> / VIEWER</span></span></a>
+      <span class="top-note"><i></i> LOCAL ASSET VIEWER</span>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow">ANIMATION WORKSPACE <span>01 / 01</span></div>
+      <h1>Bring your<br><span>characters to life.</span></h1>
+      <p>Mở bộ export Spine ngay trên trình duyệt.<br>File của bạn được xử lý tại máy, không tải lên server.</p>
+    </section>
+
+    <section class="workspace" aria-label="Spine viewer">
+      <aside class="sidebar">
+        <div class="section-heading"><span class="number">01</span><span>ASSET SETUP</span></div>
+        <label class="dropzone" id="dropzone" for="asset-input">
+          <span class="upload-icon">↑</span>
+          <strong>Kéo thả bộ Spine vào đây</strong>
+          <span>hoặc bấm để chọn nhiều file</span>
+          <span class="formats">JSON / SKEL &nbsp;·&nbsp; ATLAS &nbsp;·&nbsp; PNG</span>
+        </label>
+        <input id="asset-input" type="file" multiple accept=".json,.skel,.atlas,.png,.webp,.jpg,.jpeg" hidden>
+        <label class="folder-button" for="folder-input">Chọn cả thư mục <span>↗</span></label>
+        <input id="folder-input" type="file" multiple webkitdirectory directory hidden>
+
+        <div class="form-label">SPINE RUNTIME VERSION</div>
+        <select id="runtime-version" class="select">
+          <option value="4.2">Spine 4.2</option>
+          <option value="4.1">Spine 4.1</option>
+          <option value="4.0">Spine 4.0</option>
+          <option value="3.8">Spine 3.8</option>
+        </select>
+        <p class="hint">Chọn đúng phiên bản đã export trong Spine Editor. Viewer tải runtime tương ứng từ CDN.</p>
+
+        <div class="file-list-wrap">
+          <div class="section-heading"><span class="number">02</span><span>ĐÃ CHỌN</span><span class="file-count" id="file-count">0</span></div>
+          <div id="file-list" class="file-list"><div class="empty-files">Chưa có file nào</div></div>
+        </div>
+        <button id="open-button" class="open-button" disabled><span>▶</span> Mở animation</button>
+        <div class="sidebar-foot">SPINE RUNTIME BY ESOTERIC SOFTWARE</div>
+      </aside>
+
+      <section class="stage-wrap">
+        <div class="stage-topline"><span><i class="live-dot"></i> PREVIEW CANVAS</span><button id="clear-button" class="clear-button" hidden>XÓA FILE</button></div>
+        <div id="stage" class="stage">
+          <div id="player-container" class="player-container"></div>
+          <div id="stage-empty" class="stage-empty">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="figure"><span class="figure-head"></span><span class="figure-body"></span><span class="figure-arm"></span><span class="figure-leg"></span></div>
+            <div class="stage-caption"><span>YOUR NEXT CHARACTER</span><span>AWAITING ASSETS</span></div>
+          </div>
+          <div id="status" class="status" role="status"></div>
+        </div>
+        <div class="stage-footer"><span>WEBGL RENDERER</span><span>DRAG &nbsp;·&nbsp; ZOOM &nbsp;·&nbsp; PLAY</span></div>
+      </section>
+    </section>
+    <footer class="page-footer"><span>Made for your Spine exports.</span><a href="https://esotericsoftware.com/spine-player" target="_blank" rel="noreferrer">ABOUT SPINE WEB PLAYER ↗</a></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
