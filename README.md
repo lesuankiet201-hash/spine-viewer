@@ -1,13 +1,11 @@
 # Spine Viewer
 
-Trang web tĩnh để xem file export Spine trong trình duyệt. Chọn bộ `.json` hoặc `.skel`, `.atlas` và toàn bộ ảnh texture (`.png`, `.webp`, `.jpg`) đi cùng. Có thể kéo thả nhiều file hoặc chọn cả thư mục. Chọn runtime đúng với phiên bản Spine Editor đã export.
+Trang xem Spine trên GitHub Pages. Thư viện tải lên gồm bốn thư mục trong `assets/`; danh sách 1.973 cặp skeleton/atlas được tạo từ các file JSON/SKEL và ATLAS.
 
-## Chạy trên GitHub Pages
+## Xem trên web
 
-1. Đưa `index.html`, `style.css`, `app.js` và `README.md` lên repository GitHub.
-2. Vào **Settings → Pages**, chọn nhánh chứa file và thư mục `/ (root)`.
-3. Mở URL GitHub Pages, chọn file asset Spine để xem.
+Mở [Spine Viewer](https://lesuankiet201-hash.github.io/spine-viewer/), chọn thư mục ở danh sách GitHub, chọn nhân vật, rồi nhấn **Mở nhân vật từ GitHub**. Có thể mở export của riêng bạn bằng cách chọn thư mục hoặc kéo thả file JSON/SKEL, ATLAS và ảnh.
 
-Runtime Spine được tải từ UNPKG theo phiên bản đã chọn, nên trang cần có kết nối Internet. Asset được đọc trong trình duyệt và không gửi lên server. Web Player chính thức hỗ trợ skeleton JSON và binary cùng atlas; một số export hoặc phiên bản không tương thích có thể không mở được.
+Trang GitHub Pages được xuất bản từ `docs/`. Dữ liệu nằm trong `assets/` để không tính vào giới hạn kích thước trang Pages; viewer tải đúng bộ file đang chọn từ GitHub Raw.
 
-Tham khảo: [Spine Web Player](https://esotericsoftware.com/spine-player).
+File `.spine` là file dự án chỉnh sửa và không tự mở trong web player. Một số export cũ có thể cần runtime đúng phiên bản; Spine 3.8 và 4.x là các phiên bản được cấu hình trong viewer.

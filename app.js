@@ -9,8 +9,70 @@ const statusBox = document.querySelector('#status');
 const stageEmpty = document.querySelector('#stage-empty');
 const playerContainer = document.querySelector('#player-container');
 const versionSelect = document.querySelector('#runtime-version');
+const libraryGroup = document.querySelector('#library-group');
+const libraryCharacter = document.querySelector('#library-character');
+const loadHostedButton = document.querySelector('#load-hosted-button');
+const rawAssetRoot = 'https://raw.githubusercontent.com/lesuankiet201-hash/spine-viewer/main/';
 let files = [];
 let activePlayer = null;
+let catalogItems = [];
+
+function populateLibrary() {
+  const groups = [...new Set(catalogItems.map(item => item.title.split(' / ')[0]))];
+  libraryGroup.replaceChildren(new Option('Tất cả bộ Spine', 'all'));
+  for (const group of groups) libraryGroup.add(new Option(group, group));
+  updateCharacterOptions();
+}
+
+function updateCharacterOptions() {
+  const group = libraryGroup.value;
+  const choices = catalogItems.filter(item => group === 'all' || item.title.startsWith(`${group} / `));
+  libraryCharacter.replaceChildren(new Option(`Chọn nhân vật (${choices.length})`, ''));
+  for (let index = 0; index < choices.length; index++) {
+    const item = choices[index];
+    libraryCharacter.add(new Option(item.title, String(catalogItems.indexOf(item))));
+  }
+  libraryCharacter.disabled = choices.length === 0;
+  loadHostedButton.disabled = choices.length === 0;
+}
+
+async function loadLibrary() {
+  try {
+    const response = await fetch('./asset-catalog.json');
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    catalogItems = (await response.json()).items || [];
+    populateLibrary();
+  } catch (error) {
+    libraryGroup.replaceChildren(new Option('Không tải được thư viện', ''));
+    libraryCharacter.disabled = true;
+    showStatus(`Không đọc được danh sách Spine đã tải lên GitHub. ${error.message || ''}`);
+  }
+}
+
+libraryGroup.addEventListener('change', updateCharacterOptions);
+loadHostedButton.addEventListener('click', async () => {
+  const item = catalogItems[Number(libraryCharacter.value)];
+  if (!item) return;
+  loadHostedButton.disabled = true;
+  loadHostedButton.textContent = 'Đang tải nhân vật…';
+  try {
+    const paths = [...new Set([item.skeleton, item.atlas, ...item.textures])];
+    const remoteFiles = await Promise.all(paths.map(async path => {
+      const url = rawAssetRoot + path.split('/').map(encodeURIComponent).join('/');
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`Không tải được ${path} (HTTP ${response.status})`);
+      return new File([await response.arrayBuffer()], path.split('/').pop());
+    }));
+    if (item.version && [...versionSelect.options].some(option => option.value === item.version)) versionSelect.value = item.version;
+    setFiles(remoteFiles);
+  } catch (error) {
+    showStatus(`Tải asset từ GitHub thất bại. ${error.message || 'Kiểm tra kết nối rồi thử lại.'}`);
+  } finally {
+    loadHostedButton.disabled = false;
+    loadHostedButton.innerHTML = 'Mở nhân vật từ GitHub <span>↗</span>';
+  }
+});
+loadLibrary();
 
 function showStatus(message) {
   statusBox.textContent = message;

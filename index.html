@@ -21,12 +21,21 @@
     <section class="intro">
       <div class="eyebrow">ANIMATION WORKSPACE <span>01 / 01</span></div>
       <h1>Bring your<br><span>characters to life.</span></h1>
-      <p>Mở bộ export Spine ngay trên trình duyệt.<br>File của bạn được xử lý tại máy, không tải lên server.</p>
+      <p>Chọn một nhân vật có sẵn trong thư viện GitHub hoặc mở bộ export Spine từ máy.</p>
     </section>
 
     <section class="workspace" aria-label="Spine viewer">
       <aside class="sidebar">
         <div class="section-heading"><span class="number">01</span><span>ASSET SETUP</span></div>
+        <div class="form-label">THƯ VIỆN ĐÃ TẢI LÊN GITHUB</div>
+        <select id="library-group" class="select" aria-label="Chọn bộ Spine">
+          <option value="">Đang tải thư viện…</option>
+        </select>
+        <select id="library-character" class="select" aria-label="Chọn nhân vật" disabled>
+          <option value="">Chọn nhân vật</option>
+        </select>
+        <button id="load-hosted-button" class="folder-button" type="button" disabled>Mở nhân vật từ GitHub <span>↗</span></button>
+        <div class="form-label local-heading">HOẶC MỞ FILE TỪ MÁY</div>
         <label class="dropzone" id="dropzone" for="asset-input">
           <span class="upload-icon">↑</span>
           <strong>Kéo thả bộ Spine vào đây</strong>
